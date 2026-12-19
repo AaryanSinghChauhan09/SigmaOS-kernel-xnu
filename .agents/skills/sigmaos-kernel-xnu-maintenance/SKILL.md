@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-xnu-maintenance
-description: Maintain SigmaOS-kernel-xnu (system): Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS
+description: "Maintain SigmaOS-kernel-xnu (system): Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS"
 ---
 
 # SigmaOS-kernel-xnu Maintenance & Parity Skill
