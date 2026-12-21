@@ -4,7 +4,7 @@ Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS
 
 ## Overview
 
-`SigmaOS-kernel-xnu` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-kernel-xnu` — Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
