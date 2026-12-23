@@ -1,6 +1,7 @@
 [component]
 name = "SigmaOS-kernel-xnu"
 description = "Apple XNU Mach and BSD hybrid kernel architecture integration for SigmaOS"
+license = "GPL-3.0-or-later"
 version = "0.1.0"
 tier = 1
 
